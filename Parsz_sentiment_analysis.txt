@@ -1,0 +1,4 @@
+Sentiment Analysis Summary
+Positive: 3
+Neutral: 2
+Negative: 1
